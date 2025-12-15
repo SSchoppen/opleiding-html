@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #uitkomst{
+            background-color: red;
+        }
+        .bestaatniet{
+            background-color: yellow;
+
+        }
+        .tweede{
+            border: 2px solid green;
+        }
+    </style>
+    <script>
+       function start(){
+            let element = document.createElement("h1");
+            console.log(element);
+            element.textContent = "dit wil ik zeggen";
+            
+            document.getElementById("uitkomst").appendChild(element);
+            element.classList.add("bestaatniet");
+            element.classList.add("tweede");
+            let uitkomstelement = document.getElementById("uitkomst")
+            uitkomstelement.addEventListener('click', functie1);
+            uitkomstelement.addEventListener("click", functie2);
+            uitkomstelement.removeEventListener( "click", functie1);
+            let tweede = element.cloneNode(uitkomstelement, true);
+            document.getElementById("uitkomst").appendChild(tweede);
+            
+         //document.getElementById("uitkomst").remove();
+
+         
+        
+         }
+         
+          
+                 function weghalen(meegegevenelement){
+        meegegevenelement.remove();
+       }
+        function functie1(){
+         console.log("functie1");
+         
+         }
+
+        function functie2(){
+         console.log("functie2");
+    } 
+    </script>
+</head>
+<body>
+    <button onclick="start()">klik hier</button>
+    <div id="uitkomst">a</div>
+    <div>
+        <div onclick="weghalen(this)">optie1</div>
+        <div onclick="weghalen(this)">optie2</div>
+        <div onclick="weghalen(this)">optie3</div>
+        <div onclick="weghalen(this)">optie4</div>
+        <div onclick="weghalen(this)">optie5</div>
+        <div onclick="weghalen(this)">optie6</div>
+    </div>
+</body>
+</html>

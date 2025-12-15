@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+    <script>
+        let deteller =[0,0,0];
+        function start(){
+            console.log("start");
+            deteller[0]++;
+            document.getElementById("teller").innerHTML=deteller;
+            console.log("de andere", deteller)
+        
+    }
+    function onthouden(){
+        localStorage.setItem("kluisje", JSON.stringify (deteller));
+    }
+    function ophalen(){
+        deteller = JSON.parse(localStorage.getItem("kluisje"));
+         document.getElementById("teller").innerHTML=deteller[0];
+    } console.log("de ene", deteller)
+    function leegmaken(){
+        localStorage.removeItem("kluisje");
+        localStorage.clear()
+        document.getElementById("teller").innerHTML = "leeggemaakt";
+    }
+    </script>
+</head>
+<body>
+    <button onclick="start()">optellen</button>
+    <button onclick="onthouden()">onthouden</button>
+    <button onclick="ophalen()">getal laden</button>
+    <button onclick="leegmaken()">wissen</button>
+    <div id="teller"></div>
+</body>
+</html>

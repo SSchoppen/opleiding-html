@@ -1,0 +1,29 @@
+article{
+    border-radius:20px ;
+    padding: 20px;
+
+   border: 3px dashed black;
+
+   width: 200px;
+   top: 2px;
+   left:10px;
+   cursor:pointer ;
+   letter-spacing: 3px;
+   Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+    background-color: aqua;}
+
+ p{text-align: center;
+    background-color: white;}
+
+    img{ opacity: 0.5;
+        width: 200px;
+    ; height: 200px;}
+header{ font-style: italic ;
+font-weight: bold ;}
+
+body{background-image: url("images/paard.png");
+background-repeat: no-repeat ;
+background-color: red;
+background-position: center;
+}

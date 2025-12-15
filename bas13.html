@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+        --mijnkleur: rgb(0, 255, 102);
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }      
+         body{
+            font-family: sans-serif;
+            font-size: 5vw ;
+         }
+        
+        
+        
+         .header{
+            background: var(--mijnkleur);
+            color:  white;
+            text-align: center;
+            padding: 20px;
+         }
+
+         .container{
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+
+         }
+         .content{
+            display: flex;
+            
+        
+            background: aquamarine;
+        
+            padding: 20px;
+         }
+         .sitebar{
+            display: flex;
+        
+            background: hotpink;
+        
+            padding:5em;
+         }
+         @media(max-width: 768px){
+            .container{
+                flex-direction: column;
+            }
+         }
+
+    </style>
+</head>
+<body>
+    <header class="header">Mijn Website</header>
+    <main class="container">
+        <section class="content">Welkom op mijn resonsieve website</section>
+        <aside class="sitebar">Sitebar met extra info</aside>
+
+    </main> 
+   
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function metArrays(){
+         document.getElementById("uitkomst").innerHTML="";
+       let mijnlijst = [34, 3, 2, 5, 66];
+       console.log(mijnlijst[0]);
+
+
+        for(let x = 0; x < 3;x++ ){
+          alert();
+
+    }
+
+
+    for(let y =0;  y < mijnlijst.length ; y++ ){
+        document.getElementById("uitkomst").innerHTML += 
+        `<h1>${mijnlijst[y]}</h1>`
+   }
+ 
+    }
+function start(){
+    console.log("start");
+    tweedefunctie("goedemorgen","javascripter");
+    tweedefunctie("goedeavond","HTMLer");
+}
+function tweedefunctie(mijnparam, tweede){
+    console.log("in tweede");
+    console.log(mijnparam +" " + tweede);
+   
+   `
+   <h1>${mijnparam}</h1>
+   <h4>${tweede}</h4>
+   `;
+
+}
+
+</script>
+<body>
+    <input id="invoer">
+    <button onclick="metArrays()">Klik Hier</button>
+    <div id="uitkomst">klik op de button </div>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  <style>
+   h1  {color:red;}
+   p { background-color: aqua; color: darkviolet ;}
+  </style>
+    <script>
+    
+    
+        
+
+        
+    
+        
+        async function start() {
+            try {
+                const response = await fetch("https://official-joke-api.appspot.com/random_joke");
+                const data = await response.json();
+
+                console.log(data);
+
+                document.getElementById("setup").innerHTML = data.setup;
+                document.getElementById("punchline").innerHTML = data.punchline;
+            
+            } catch (error) {
+                console.error("Fout bij ophalen mop:", error);
+            }
+        }
+        
+         
+    </script>
+</head>
+<body>
+    <input id="start">
+    <button onclick="start()">mop</button>
+    <h1 id="setup">klik op de knop voor een mop</h1>
+    <p id="punchline"> </p>
+    
+</body>
+</html>

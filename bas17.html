@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .fade{
+    opacity: 0;
+    transition: opacity 1s;
+}
+.show{
+    opacity:1;
+
+    } 
+    .foutief{
+       border: 2px solid rgb(241, 8, 8); 
+       background-color: blueviolet;
+}
+    </style>
+    <script>
+        function start(){
+            const element = document.createElement("div");
+            element.classList.add("fade");
+            element.textContent = "fade in element";
+            document.body.appendChild(element);
+
+            setTimeout(() =>{
+                element.classList.add("show");
+             } ,100);
+             const invoer = document.getElementById("naam");
+             if( invoer.value.trim() ===""){
+                invoer.classList.add("foutief")
+             }
+
+
+ }
+    </script>
+
+</head>
+<body>
+    <button onclick="start()">klik hier</button>
+   naam:<input id="naam">
+</body>
+</html>

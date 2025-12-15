@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        function start(){
+
+        
+      let tekst = "maandag";
+      let nieuwe = tekst.lastIndexOf("a",4);
+      let lijst = ["maandag" , "dinsdag"];
+       let nieuwelengte = lijst.unshift("woensdag","donderdag",);
+      console.log(lijst);
+            console.log(nieuwelengte);
+      let getallen = [5, 2, 8, 9, 7];
+      getallen.sort();   
+      console.log(getallen);
+     
+      let andereknop = document.getElementById("tweedeknop");
+   console.log(andereknop)
+    andereknop.click()
+
+}
+    </script>
+</head>
+<body>
+   
+    <input id="invoer">
+    
+    <button onclick="start()">klik hier</button>
+    <button id="tweedeknop" onclick="alert()">tweede</button>
+    <div id="uitkomst">uitkomst</div>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    h2{
+        color: red;
+    }
+    </style>
+    <script>
+        let Boodschappenlijst = [];
+         function start(){
+             document.getElementById("uitkomst").innerHTML ="";
+            console.log("start");
+            let product = {
+                naam :  document.getElementById("naaminvoer").value,
+                prijs :  document.getElementById("bedraginvoer").value,
+                kopen : function(){
+                    return "<h2> "+this.naam+"</h2><p> "+this.prijs+"</p>"
+                }
+            }
+           
+
+            Boodschappenlijst.push(product);
+            console.log(Boodschappenlijst)
+            for(let x = 0; x < Boodschappenlijst.length; x++){
+            document.getElementById("uitkomst").innerHTML +=
+             Boodschappenlijst[x].kopen();}
+            }
+    </script>
+
+</head>
+<body>
+  <h1>Boodschappenlijst:</h1> 
+   Wat moet ik kopen  Artikel: <input id="naaminvoer">
+   Begroting:<input id="bedraginvoer">
+   
+    <button onclick="start()">klik hier</button>
+    <div id="uitkomst">uitkomst</div>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.item{
+    padding: 10px;
+    margin: 10px;
+    background-color: lightgray;
+    transition: background-color 1.5s ease;
+}  
+    .highlight{
+        background-color: yellowgreen;
+    
+    }
+    .verborgen{
+        display: none;
+    }
+    .zichtbaar{
+        display: block;
+    }
+    </style>
+</head>
+<script>
+    function start(){
+        console.log("start");
+        const item = document.createElement("div");
+        item.textContent = "Nieuw item";
+        item.classList.add("item");
+        document.body.appendChild(item);
+
+        item.classList.add("highlight");
+        const melding = document.getElementById("melding");
+        melding.classList.remove("verborgen")
+        melding.classList.add("zichtbaar")
+    
+
+        setTimeout( () =>{
+           item.classList.remove("highlight");
+           item.style.border = "2px solid red";
+           melding.classList.add("verborgen")
+           melding.classList.remove("zichtbaar")
+        } , 2000 );
+    }
+</script>
+<body>
+    <button onclick="start()">klik hier</button>
+    <div id="melding" class= "verborgen">Actie voltooid</div>
+</body>
+</html>

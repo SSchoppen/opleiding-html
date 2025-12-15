@@ -1,0 +1,1 @@
+console.log ("in het js script")
